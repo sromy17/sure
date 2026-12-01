@@ -1,0 +1,13 @@
+# Secrets — real credentials live here, never in git
+.env
+sure.env
+*.env
+
+# Vendored upstream source: Sure (github.com/we-promise/sure) is cloned
+# under src/ with its own git history; it is not part of this repo.
+src/
+
+# General
+.DS_Store
+*.zip
+*.log
